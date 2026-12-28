@@ -1,35 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56">
-  <defs>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#e0112b" stop-opacity="0"/>
-      <stop offset="0.25" stop-color="#e0112b" stop-opacity="0.85"/>
-      <stop offset="0.5" stop-color="#ffd9de"/>
-      <stop offset="0.75" stop-color="#e0112b" stop-opacity="0.85"/>
-      <stop offset="1" stop-color="#e0112b" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="moon" cx="0.4" cy="0.35" r="0.9">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.7" stop-color="#f5ecec"/>
-      <stop offset="1" stop-color="#c9a7ad"/>
-    </radialGradient>
-  </defs>
-  <rect x="40" y="27" width="1120" height="2" fill="url(#line)"/>
-  <g fill="#ff2a44">
-    <circle cx="470" cy="28" r="3"/><circle cx="500" cy="28" r="2"/>
-    <circle cx="700" cy="28" r="3"/><circle cx="730" cy="28" r="2"/>
-    <circle cx="180" cy="28" r="2.5"/><circle cx="1020" cy="28" r="2.5"/>
-  </g>
-  <g transform="translate(600 28)">
-    <circle r="17" fill="none" stroke="#e0112b" stroke-width="1.5" opacity="0.8"/>
-    <circle r="11" fill="url(#moon)"/>
-    <circle cx="-3" cy="-3" r="2.4" fill="#d8c3c8"/>
-    <circle cx="4" cy="3" r="1.8" fill="#d8c3c8"/>
-    <path d="M-34 0 L-24 -6 L-24 6 Z" fill="#e0112b"/>
-    <path d="M34 0 L24 -6 L24 6 Z" fill="#e0112b"/>
-  </g>
-  <g fill="#ffd9de">
-    <path d="M300 14 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/>
-    <path d="M900 14 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/>
-    <circle cx="380" cy="42" r="1.6"/><circle cx="820" cy="42" r="1.6"/>
-  </g>
+<style>
+.tw{fill:#ff8fa0;animation:tw 2.6s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+.moon{transform-origin:600px 28px;animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}
+.ring{transform-origin:600px 28px;animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.flow{animation:flow 5s linear infinite}
+@keyframes flow{from{stroke-dashoffset:120}to{stroke-dashoffset:0}}
+</style>
+<defs>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e0112b" stop-opacity="0"/><stop offset=".25" stop-color="#e0112b" stop-opacity=".85"/><stop offset=".5" stop-color="#ffd9de"/><stop offset=".75" stop-color="#e0112b" stop-opacity=".85"/><stop offset="1" stop-color="#e0112b" stop-opacity="0"/></linearGradient>
+<radialGradient id="mg" cx=".4" cy=".35" r=".9"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#f5ecec"/><stop offset="1" stop-color="#c9a7ad"/></radialGradient>
+</defs>
+<rect x="40" y="27" width="1120" height="2" fill="url(#line)"/>
+<line class="flow" x1="40" y1="28" x2="1160" y2="28" stroke="#ffd9de" stroke-width="2" stroke-dasharray="3 27" opacity=".8"/>
+<circle class="tw" style="animation-delay:0.0s" cx="180" cy="28" r="2.6"/><circle class="tw" style="animation-delay:0.4s" cx="300" cy="28" r="2.6"/><circle class="tw" style="animation-delay:0.8s" cx="380" cy="28" r="2.6"/><circle class="tw" style="animation-delay:1.2s" cx="470" cy="28" r="2.6"/><circle class="tw" style="animation-delay:1.6s" cx="500" cy="28" r="2.6"/><circle class="tw" style="animation-delay:2.0s" cx="700" cy="28" r="2.6"/><circle class="tw" style="animation-delay:2.4s" cx="730" cy="28" r="2.6"/><circle class="tw" style="animation-delay:2.8s" cx="820" cy="28" r="2.6"/><circle class="tw" style="animation-delay:3.2s" cx="900" cy="28" r="2.6"/><circle class="tw" style="animation-delay:3.6s" cx="1020" cy="28" r="2.6"/>
+<g class="ring"><circle cx="600" cy="28" r="17" fill="none" stroke="#e0112b" stroke-width="1.5" stroke-dasharray="6 7" opacity=".85"/></g>
+<g class="moon"><circle cx="600" cy="28" r="11" fill="url(#mg)"/><circle cx="597" cy="25" r="2.4" fill="#d8c3c8"/><circle cx="604" cy="31" r="1.8" fill="#d8c3c8"/></g>
+<path d="M566 28 L576 22 L576 34 Z" fill="#e0112b"/><path d="M634 28 L624 22 L624 34 Z" fill="#e0112b"/>
 </svg>

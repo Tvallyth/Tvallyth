@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.jpg" alt="Crimson moon over a red temple bridge" width="100%" />
+<img src="./banner.svg" alt="Crimson moon over a red temple bridge" width="100%" />
 
 <img src="./divider.svg" alt="" width="100%" />
 
@@ -76,15 +76,11 @@
 
 ### ✦ &nbsp;GitHub Stats&nbsp; ✦
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tvallyth&theme=radical" alt="De Vyc.jq GitHub stats" height="170" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tvallyth&theme=radical" alt="Top languages" height="170" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tvallyth&theme=radical" alt="De Vyc.jq GitHub stats" width="340" height="200" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tvallyth&theme=radical" alt="Top languages" width="340" height="200" />
 
-<img src="https://streak-stats.demolab.com/?user=Tvallyth&hide_border=true&background=141321&stroke=E0112B&ring=FF2A44&fire=FF2A44&currStreakNum=F5ECEC&sideNums=F5ECEC&currStreakLabel=FF8FA0&sideLabels=F5ECEC&dates=FFB3BC" alt="GitHub streak" height="170" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Tvallyth&theme=radical" alt="Most commit language" height="170" />
-
-### ✦ &nbsp;Trophies&nbsp; ✦
-
-<img src="https://github-trophies.vercel.app/?username=Tvallyth&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7&title=MultiLanguage,LongTimeUser,NewUser,Commits,Followers,PullRequest,Repositories" alt="De Vyc.jq GitHub trophies" width="100%" />
+<img src="https://streak-stats.demolab.com/?user=Tvallyth&hide_border=true&background=141321&card_width=340&card_height=200&stroke=E0112B&ring=FF2A44&fire=FF2A44&currStreakNum=F5ECEC&sideNums=F5ECEC&currStreakLabel=FF8FA0&sideLabels=F5ECEC&dates=FFB3BC" alt="GitHub streak" width="340" height="200" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Tvallyth&theme=radical&utcOffset=7" alt="Productive time" width="340" height="200" />
 
 </div>
 
@@ -94,7 +90,7 @@
 
 ### ✦ &nbsp;Contribution Activity&nbsp; ✦
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tvallyth&bg_color=0a0a0c&color=f5ecec&line=e0112b&point=ffffff&area=true&area_color=7a0a1e&hide_border=true&custom_title=De%20Vyc.jq%20Contribution%20Graph" alt="Contribution activity graph" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tvallyth&bg_color=141321&color=f5ecec&line=e0112b&point=ffffff&area=true&area_color=7a0a1e&hide_border=true&custom_title=De%20Vyc.jq%20Contribution%20Graph" alt="Contribution activity graph" width="100%" />
 
 <img src="./quote.svg" alt="Under the crimson moon, keep creating — and make it alive. — De Vyc.jq" width="100%" />
 

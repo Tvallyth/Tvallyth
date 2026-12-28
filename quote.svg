@@ -1,20 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0a0a0c"/>
-      <stop offset="0.5" stop-color="#2b050d"/>
-      <stop offset="1" stop-color="#0a0a0c"/>
-    </linearGradient>
-    <radialGradient id="moon" cx="0.4" cy="0.35" r="0.9">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.7" stop-color="#f5ecec"/>
-      <stop offset="1" stop-color="#c9a7ad"/>
-    </radialGradient>
-  </defs>
-  <rect x="6" y="6" width="1188" height="178" rx="24" fill="url(#bg)" stroke="#7a0a1e" stroke-width="2"/>
-  <circle cx="600" cy="46" r="20" fill="url(#moon)"/>
-  <circle cx="593" cy="40" r="4" fill="#d8c3c8"/>
-  <g fill="#ff2a44"><circle cx="520" cy="46" r="3"/><circle cx="680" cy="46" r="3"/></g>
-  <text x="600" y="116" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="34" fill="#f5ecec">“Under the crimson moon, keep creating — and make it alive.”</text>
-  <text x="600" y="156" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" letter-spacing="4" fill="#ff8fa0">— DE VYC.JQ</text>
+<style>
+.tw{fill:#ffd9de;animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.12}50%{opacity:.9}}
+.glow{transform-origin:600px 46px;animation:glow 5s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:.4;transform:scale(1)}50%{opacity:.85;transform:scale(1.12)}}
+.float{animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a0a0c"/><stop offset=".5" stop-color="#2b050d"/><stop offset="1" stop-color="#0a0a0c"/></linearGradient>
+<radialGradient id="mg" cx=".4" cy=".35" r=".9"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#f5ecec"/><stop offset="1" stop-color="#c9a7ad"/></radialGradient>
+<radialGradient id="gl"><stop offset="0" stop-color="#ffd9de" stop-opacity=".55"/><stop offset="1" stop-color="#ffd9de" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="6" y="6" width="1188" height="178" rx="24" fill="url(#bg)" stroke="#7a0a1e" stroke-width="2"/>
+<circle class="tw" style="animation-delay:0.84s" cx="415" cy="128" r="1.2"/><circle class="tw" style="animation-delay:0.81s" cx="74" cy="42" r="1.7"/><circle class="tw" style="animation-delay:0.25s" cx="495" cy="37" r="1.7"/><circle class="tw" style="animation-delay:2.59s" cx="969" cy="22" r="1.7"/><circle class="tw" style="animation-delay:2.98s" cx="895" cy="88" r="2.1"/><circle class="tw" style="animation-delay:0.39s" cx="1119" cy="81" r="1.2"/><circle class="tw" style="animation-delay:2.91s" cx="576" cy="32" r="1.2"/><circle class="tw" style="animation-delay:0.61s" cx="678" cy="98" r="2.1"/><circle class="tw" style="animation-delay:2.28s" cx="633" cy="134" r="2.1"/><circle class="tw" style="animation-delay:2.02s" cx="594" cy="108" r="1.2"/><circle class="tw" style="animation-delay:2.98s" cx="115" cy="23" r="1.2"/><circle class="tw" style="animation-delay:2.20s" cx="428" cy="151" r="1.7"/><circle class="tw" style="animation-delay:0.74s" cx="955" cy="47" r="2.1"/><circle class="tw" style="animation-delay:2.46s" cx="925" cy="146" r="2.1"/><circle class="tw" style="animation-delay:2.50s" cx="845" cy="149" r="1.7"/><circle class="tw" style="animation-delay:2.06s" cx="510" cy="107" r="1.2"/><circle class="tw" style="animation-delay:2.50s" cx="326" cy="123" r="1.7"/><circle class="tw" style="animation-delay:2.95s" cx="305" cy="23" r="1.2"/><circle class="tw" style="animation-delay:1.88s" cx="563" cy="130" r="1.2"/><circle class="tw" style="animation-delay:0.17s" cx="820" cy="149" r="2.1"/><circle class="tw" style="animation-delay:2.91s" cx="536" cy="95" r="1.2"/><circle class="tw" style="animation-delay:1.38s" cx="362" cy="88" r="1.7"/>
+<circle class="glow" cx="600" cy="46" r="46" fill="url(#gl)"/>
+<g class="float"><circle cx="600" cy="46" r="20" fill="url(#mg)"/><circle cx="593" cy="40" r="4" fill="#d8c3c8"/></g>
+<g fill="#ff2a44"><circle cx="520" cy="46" r="3"/><circle cx="680" cy="46" r="3"/></g>
+<text x="600" y="116" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="34" fill="#f5ecec">&#8220;Under the crimson moon, keep creating &#8212; and make it alive.&#8221;</text>
+<text x="600" y="156" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" letter-spacing="4" fill="#ff8fa0">&#8212; DE VYC.JQ</text>
 </svg>

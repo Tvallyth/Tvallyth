@@ -1,26 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 180" width="1440" height="180" role="img" aria-label="Crimson moon waves">
-  <defs>
-    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#12060a"/><stop offset="0.35" stop-color="#4a0714"/>
-      <stop offset="0.62" stop-color="#c40e2e"/><stop offset="0.85" stop-color="#5c0a1a"/>
-      <stop offset="1" stop-color="#0a0a0c"/>
-    </linearGradient>
-    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7a0a1e" stop-opacity="0.55"/>
-      <stop offset="0.5" stop-color="#ff2a44" stop-opacity="0.75"/>
-      <stop offset="1" stop-color="#2b050d" stop-opacity="0.55"/>
-    </linearGradient>
-    <radialGradient id="moon" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#ffffff"/><stop offset="0.75" stop-color="#e8e4da"/>
-      <stop offset="1" stop-color="#b9b2a4"/>
-    </radialGradient>
-  </defs>
-  <rect width="1440" height="180" fill="#0a0a0c"/>
-  <circle cx="720" cy="58" r="34" fill="url(#moon)" opacity="0.95"/>
-  <circle cx="706" cy="48" r="6" fill="#cfc8ba" opacity="0.6"/>
-  <circle cx="734" cy="66" r="4" fill="#cfc8ba" opacity="0.5"/>
-  <path fill="url(#g2)" d="M0,96 C180,60 320,128 520,100 C700,76 820,128 1020,102 C1200,80 1330,118 1440,92 L1440,180 L0,180 Z"/>
-  <path fill="url(#g1)" d="M0,124 C200,92 360,150 580,126 C760,108 900,152 1100,130 C1250,114 1360,140 1440,122 L1440,180 L0,180 Z"/>
-  <path fill="#e0112b" opacity="0.85" d="M0,152 C240,128 420,168 660,150 C880,134 1060,168 1440,146 L1440,180 L0,180 Z"/>
-  <g fill="#ffd9de"><circle cx="180" cy="34" r="2"/><circle cx="420" cy="22" r="1.6"/><circle cx="980" cy="28" r="2"/><circle cx="1210" cy="44" r="1.6"/><circle cx="560" cy="40" r="1.4"/><circle cx="860" cy="18" r="1.4"/></g>
+<style>
+.tw{fill:#ffd9de;animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.95}}
+.glow{transform-origin:720px 58px;animation:glow 5s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:.4;transform:scale(1)}50%{opacity:.8;transform:scale(1.1)}}
+.a{animation:roll 11s linear infinite}
+.b{animation:roll 7.5s linear infinite reverse}
+.c{animation:roll 5.5s linear infinite}
+@keyframes roll{from{transform:translateX(0)}to{transform:translateX(-720px)}}
+</style>
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#12060a"/><stop offset=".35" stop-color="#4a0714"/><stop offset=".62" stop-color="#c40e2e"/><stop offset=".85" stop-color="#5c0a1a"/><stop offset="1" stop-color="#0a0a0c"/></linearGradient>
+<radialGradient id="mg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffffff"/><stop offset=".75" stop-color="#e8e4da"/><stop offset="1" stop-color="#b9b2a4"/></radialGradient>
+<radialGradient id="gl"><stop offset="0" stop-color="#ffd9de" stop-opacity=".5"/><stop offset="1" stop-color="#ffd9de" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1440" height="180" fill="#0a0a0c"/>
+<circle class="tw" style="animation-delay:0.01s" cx="765" cy="33" r="2"/><circle class="tw" style="animation-delay:0.97s" cx="90" cy="68" r="1.6"/><circle class="tw" style="animation-delay:0.65s" cx="394" cy="12" r="1.6"/><circle class="tw" style="animation-delay:1.14s" cx="992" cy="29" r="2"/><circle class="tw" style="animation-delay:1.97s" cx="528" cy="44" r="1.2"/><circle class="tw" style="animation-delay:0.27s" cx="203" cy="21" r="1.6"/><circle class="tw" style="animation-delay:1.76s" cx="826" cy="13" r="1.6"/><circle class="tw" style="animation-delay:0.91s" cx="496" cy="17" r="2"/><circle class="tw" style="animation-delay:2.87s" cx="337" cy="54" r="2"/><circle class="tw" style="animation-delay:2.35s" cx="1241" cy="36" r="1.6"/><circle class="tw" style="animation-delay:2.16s" cx="1032" cy="21" r="1.6"/><circle class="tw" style="animation-delay:2.17s" cx="1337" cy="21" r="1.2"/><circle class="tw" style="animation-delay:2.47s" cx="1070" cy="52" r="1.6"/><circle class="tw" style="animation-delay:2.20s" cx="1055" cy="20" r="2"/><circle class="tw" style="animation-delay:2.26s" cx="1184" cy="65" r="1.2"/><circle class="tw" style="animation-delay:2.48s" cx="1216" cy="63" r="2"/><circle class="tw" style="animation-delay:2.05s" cx="1336" cy="26" r="1.2"/><circle class="tw" style="animation-delay:0.09s" cx="292" cy="52" r="1.6"/><circle class="tw" style="animation-delay:2.88s" cx="791" cy="65" r="1.6"/><circle class="tw" style="animation-delay:1.68s" cx="1305" cy="13" r="2"/><circle class="tw" style="animation-delay:1.59s" cx="520" cy="43" r="1.6"/><circle class="tw" style="animation-delay:0.01s" cx="163" cy="59" r="2"/><circle class="tw" style="animation-delay:2.69s" cx="208" cy="54" r="2"/><circle class="tw" style="animation-delay:0.20s" cx="990" cy="28" r="1.2"/>
+<circle class="glow" cx="720" cy="58" r="72" fill="url(#gl)"/>
+<circle cx="720" cy="58" r="34" fill="url(#mg)" opacity=".95"/><circle cx="706" cy="48" r="6" fill="#cfc8ba" opacity=".6"/><circle cx="734" cy="66" r="4" fill="#cfc8ba" opacity=".5"/>
+<g class="a"><path fill="#ff2a44" opacity=".28" d="M0,98 C180.0,78 540.0,118 720,98 C900.0,78 1260.0,118 1440,98 C1620.0,78 1980.0,118 2160,98 L2160,180 L0,180 Z"/></g>
+<g class="b"><path fill="url(#g1)" opacity=".9" d="M0,126 C180.0,110 540.0,142 720,126 C900.0,110 1260.0,142 1440,126 C1620.0,110 1980.0,142 2160,126 L2160,180 L0,180 Z"/></g>
+<g class="c"><path fill="#e0112b" opacity=".8" d="M0,152 C180.0,140 540.0,164 720,152 C900.0,140 1260.0,164 1440,152 C1620.0,140 1980.0,164 2160,152 L2160,180 L0,180 Z"/></g>
 </svg>
