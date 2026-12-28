@@ -35,8 +35,8 @@
 
 **[De Windmolen — dehangout](https://github.com/Tvallyth/dehangout)** · showcase Belanda yang hidup: poster, animasi scroll, dan film 3D Kinderdijk.
 
-<img src="https://github-readme-stats.vercel.app/api?username=Tvallyth&show_icons=true&hide_border=true&bg_color=0d1b3e&title_color=f2c230&icon_color=f36c21&text_color=e8e6f0&ring_color=f36c21" alt="Tvallyth GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tvallyth&layout=compact&hide_border=true&bg_color=0d1b3e&title_color=f2c230&text_color=e8e6f0" alt="Top languages" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tvallyth&theme=tokyonight" alt="Tvallyth GitHub stats" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tvallyth&theme=tokyonight" alt="Top languages" height="165" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tvallyth&bg_color=0d1b3e&color=e8e6f0&line=f36c21&point=f2c230&area=true&area_color=21468b&hide_border=true" alt="Contribution activity graph" width="100%" />
 
