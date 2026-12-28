@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#160409"/>
+      <stop offset="0.55" stop-color="#0a0a0c"/>
+      <stop offset="1" stop-color="#2b050d"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.4" cy="0.35" r="0.9">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.7" stop-color="#f5ecec"/>
+      <stop offset="1" stop-color="#c9a7ad"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7a0a1e"/>
+      <stop offset="0.5" stop-color="#ff2a44"/>
+      <stop offset="1" stop-color="#7a0a1e"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="1188" height="288" rx="26" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+  <g fill="#ffd9de" opacity="0.8">
+    <circle cx="90" cy="52" r="2"/><circle cx="180" cy="36" r="1.5"/>
+    <circle cx="1060" cy="48" r="2"/><circle cx="1140" cy="90" r="1.5"/>
+    <circle cx="70" cy="240" r="1.5"/><circle cx="1120" cy="248" r="2"/>
+    <path d="M1010 30 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z"/>
+    <path d="M140 250 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/>
+  </g>
+  <circle cx="1052" cy="96" r="52" fill="url(#moon)"/>
+  <circle cx="1034" cy="80" r="9" fill="#d8c3c8"/>
+  <circle cx="1072" cy="112" r="7" fill="#d8c3c8"/>
+  <circle cx="1058" cy="128" r="5" fill="#e2cfd3"/>
+  <path d="M0 268 Q 200 232 420 258 T 840 254 T 1200 246 L1200 300 L0 300 Z" fill="#7a0a1e" opacity="0.55"/>
+  <path d="M0 284 Q 260 254 520 276 T 1200 268 L1200 300 L0 300 Z" fill="#c40e2e" opacity="0.5"/>
+  <text x="70" y="86" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#f5ecec">About <tspan fill="#ff2a44" font-style="italic">De Vyc.jq</tspan></text>
+  <rect x="72" y="104" width="180" height="3" fill="#e0112b"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" fill="#e8d7da">
+    <text x="70" y="152">Creative developer crafting immersive interfaces,</text>
+    <text x="70" y="190">smooth motion, and living 3D experiences.</text>
+    <text x="70" y="236" fill="#ffb3bc">Every pixel deliberate. Every animation alive.</text>
+  </g>
+</svg>
