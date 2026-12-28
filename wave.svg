@@ -1,12 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 120" preserveAspectRatio="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 180" width="1440" height="180" role="img" aria-label="Crimson moon waves">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#21468b"/>
-      <stop offset="0.45" stop-color="#7b4b94"/>
-      <stop offset="0.75" stop-color="#f36c21"/>
-      <stop offset="1" stop-color="#f2c230"/>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#12060a"/><stop offset="0.35" stop-color="#4a0714"/>
+      <stop offset="0.62" stop-color="#c40e2e"/><stop offset="0.85" stop-color="#5c0a1a"/>
+      <stop offset="1" stop-color="#0a0a0c"/>
     </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7a0a1e" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#ff2a44" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#2b050d" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.75" stop-color="#e8e4da"/>
+      <stop offset="1" stop-color="#b9b2a4"/>
+    </radialGradient>
   </defs>
-  <path d="M0,64 C160,20 320,104 480,64 C640,24 800,104 960,64 C1120,24 1200,72 1280,52 L1280,120 L0,120 Z" fill="url(#g)" opacity="0.55"/>
-  <path d="M0,84 C180,44 340,116 520,84 C700,52 860,116 1040,84 C1160,62 1230,88 1280,76 L1280,120 L0,120 Z" fill="#0d1b3e" opacity="0.9"/>
+  <rect width="1440" height="180" fill="#0a0a0c"/>
+  <circle cx="720" cy="58" r="34" fill="url(#moon)" opacity="0.95"/>
+  <circle cx="706" cy="48" r="6" fill="#cfc8ba" opacity="0.6"/>
+  <circle cx="734" cy="66" r="4" fill="#cfc8ba" opacity="0.5"/>
+  <path fill="url(#g2)" d="M0,96 C180,60 320,128 520,100 C700,76 820,128 1020,102 C1200,80 1330,118 1440,92 L1440,180 L0,180 Z"/>
+  <path fill="url(#g1)" d="M0,124 C200,92 360,150 580,126 C760,108 900,152 1100,130 C1250,114 1360,140 1440,122 L1440,180 L0,180 Z"/>
+  <path fill="#e0112b" opacity="0.85" d="M0,152 C240,128 420,168 660,150 C880,134 1060,168 1440,146 L1440,180 L0,180 Z"/>
+  <g fill="#ffd9de"><circle cx="180" cy="34" r="2"/><circle cx="420" cy="22" r="1.6"/><circle cx="980" cy="28" r="2"/><circle cx="1210" cy="44" r="1.6"/><circle cx="560" cy="40" r="1.4"/><circle cx="860" cy="18" r="1.4"/></g>
 </svg>
