@@ -1,11 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="110" viewBox="0 0 1280 110" preserveAspectRatio="none">
-<style>.w1{animation:roll 14s linear infinite}.w2{animation:roll2 22s linear infinite}.w3{animation:roll 30s linear infinite}
-@keyframes roll{from{transform:translateX(0)}to{transform:translateX(-1280px)}}
-@keyframes roll2{from{transform:translateX(-1280px)}to{transform:translateX(0)}}
-.tw{fill:#fff;animation:tw 3.6s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.15}50%{opacity:.8}}</style>
-<defs><path id="wv" d="M0,62 C210,30 420,92 640,62 C860,32 1070,90 1280,62 L1280,110 L0,110 Z"/></defs>
-<g class="w3" fill="#4a3a52" opacity=".55"><use href="#wv" y="16"/><use href="#wv" x="1280" y="16"/></g>
-<g class="w2" fill="#6d4a63" opacity=".65"><use href="#wv" y="8"/><use href="#wv" x="1280" y="8"/></g>
-<g class="w1" fill="#8a5f78" opacity=".8"><use href="#wv"/><use href="#wv" x="1280"/></g>
-<circle class="tw" cx="240" cy="18" r="1.6"/><circle class="tw" cx="640" cy="10" r="2" style="animation-delay:1s"/><circle class="tw" cx="1040" cy="20" r="1.6" style="animation-delay:2s"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="170" viewBox="0 0 1280 170">
+<defs><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff2438"/><stop offset=".55" stop-color="#8f0f1e"/><stop offset="1" stop-color="#1a0207"/></linearGradient>
+<radialGradient id="mg"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".45" stop-color="#ff4658" stop-opacity=".2"/><stop offset="1" stop-color="#ff2438" stop-opacity="0"/></radialGradient></defs>
+<style>.w1{animation:a 7s linear infinite}.w2{animation:b 11s linear infinite}.w3{animation:a 15s linear infinite}
+@keyframes a{from{transform:translateX(0)}to{transform:translateX(-640px)}}
+@keyframes b{from{transform:translateX(-640px)}to{transform:translateX(0)}}
+.tw{fill:#fff;animation:t 3s ease-in-out infinite}@keyframes t{0%,100%{opacity:.12}50%{opacity:.95}}
+.glow{transform-origin:640px 44px;animation:g 5s ease-in-out infinite}@keyframes g{0%,100%{opacity:.6;transform:scale(1)}50%{opacity:1;transform:scale(1.14)}}</style>
+<rect width="1280" height="170" fill="#050203"/>
+<circle class="glow" cx="640" cy="44" r="80" fill="url(#mg)"/><circle cx="640" cy="44" r="24" fill="#f4f6fb"/><circle cx="631" cy="37" r="4" fill="#c9d2e0"/>
+<circle class="tw" cx="180" cy="34" r="1.8"/><circle class="tw" cx="420" cy="20" r="1.4" style="animation-delay:.8s"/><circle class="tw" cx="880" cy="26" r="1.8" style="animation-delay:1.5s"/><circle class="tw" cx="1100" cy="42" r="1.4" style="animation-delay:2.1s"/>
+<g class="w3" opacity=".35"><path d="M0 92 Q160 58 320 92 T640 92 T960 92 T1280 92 T1600 92 T1920 92 V170 H0Z" fill="#ff4658"/></g>
+<g class="w2" opacity=".55"><path d="M0 112 Q160 78 320 112 T640 112 T960 112 T1280 112 T1600 112 T1920 112 V170 H0Z" fill="#c11226"/></g>
+<g class="w1"><path d="M0 134 Q160 100 320 134 T640 134 T960 134 T1280 134 T1600 134 T1920 134 V170 H0Z" fill="url(#wg)"/></g>
 </svg>
